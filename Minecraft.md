@@ -26,10 +26,11 @@ I find it is much easier to start out by doing the following things:
 10. Have fun, be creative!  The fun part of Minecraft is that you can make anything! Even working machines!  If you don't want the mobs to interfere, build what you want in Creative Mode then invite your friends using the Minecraft Server program to play around on it.
 
 ## See Also
+* [Games](Games)
 * [Java](Java)
 * [Steam](Steam)
 * [League of Legends](League of Legends)
-* [Games](Games)
+* [Legos](Legos)
 
 ## External Links
 * https://minecraft.net/
