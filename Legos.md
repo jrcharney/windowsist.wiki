@@ -10,13 +10,7 @@ These amazing little plastic bricks have stood the test of time since they were 
 
 **LDraw** is a system of free software tools for modeling Lego creations in 3D on a computer. The LDraw file format and original program were written by James Jessiman (1971-1997), although the file format has since evolved. He also modeled many of the original parts in the parts library, which is under continuous maintenance and extension by the LDraw community. Although Jessiman passed away in 1997 due to complications from influenza, a variety of programs have been written that use the LDraw parts library, and file format. LDraw models are frequently rendered in [POV-Ray](POV-Ray), a free 3D ray tracer.
 
-It's recommended to install POV-Ray and LDView for extended features.
-
-The Order of which to install the software
-
-1. POV-Ray
-2. LDraw
-3. LDView
+It's recommended to install POV-Ray and LDView for extended features.  But you don't need to worry about that.  Just install the LDraw all-in-one installer which includes it all.
 
 ### MLCAD
 
