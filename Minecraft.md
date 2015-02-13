@@ -11,6 +11,7 @@ In the early days, Minecraft was about $10.  But thanks to it enormous popularit
 6. Log in to the game, play have fun and HHHHHHHHSSSSSSSSSSSSS ***BOOM!***
 
 ## Personal tips
+
 I find it is much easier to start out by doing the following things:
 1. Chop down a couple of trees with your bare hands.  Enough to make two doors, a workbench, and a wooden axe.
 2. Pick a spot in a cliff.  If you can find something with Coal, Iron, Gold, Diamons, Lapis Lazuli, or Red Dust embedded in the rock, that's good.  Dig in and make a small shelter.  It will get dark very quickly. (Night and day take about 15 minutes each until you can make the bed. Which you won't be able to do for the first week or so.)
