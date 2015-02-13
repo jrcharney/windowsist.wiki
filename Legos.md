@@ -6,11 +6,16 @@ These amazing little plastic bricks have stood the test of time since they were 
 
 ## Programs
 
-### Lego Creator
-
 ### LDraw
 
 **LDraw** is a system of free software tools for modeling Lego creations in 3D on a computer. The LDraw file format and original program were written by James Jessiman (1971-1997), although the file format has since evolved. He also modeled many of the original parts in the parts library, which is under continuous maintenance and extension by the LDraw community. Although Jessiman passed away in 1997 due to complications from influenza, a variety of programs have been written that use the LDraw parts library, and file format. LDraw models are frequently rendered in [POV-Ray](POV-Ray), a free 3D ray tracer.
+
+### MLCAD
+
+**Mike's LEGO Computer Aided Design** (**MLCAD**) is a virtual modeling program designed for use with LEGO parts. Using the LDraw LEGO parts library, it provides the ability to build virtual LEGO models.
+
+### Lego Digital Designer
+**LEGO Digital Designer** (**LDD**) is a free computer program produced by the LEGO Group as a part of LEGO Design byME. The program allows users to build models using virtual LEGO bricks, in a computer-aided design like manner, and then have LEGO send them the set they designed.  Howerver, on January 16, 2012, LEGO Design byME was discontinued, but the program is still available.  Users can also take "screenshots" of their models and store the models on their computer in an .LXF file.
 
 ## See Also
 * [POV-Ray](POV-Ray)
@@ -22,6 +27,7 @@ These amazing little plastic bricks have stood the test of time since they were 
 * http://www.lego.com/
 * http://www.ldraw.org/
 * http://mlcad.lm-software.com/
+* http://ldd.lego.com/
 * http://www.makerbot.com/blog/2012/05/21/questions-from-maker-faire-how-many-bricks/
 * http://www.thingiverse.com/thing:5699
 * http://www.usfirst.org/roboticsprograms/fll
