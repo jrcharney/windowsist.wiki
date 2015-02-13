@@ -12,6 +12,12 @@ These amazing little plastic bricks have stood the test of time since they were 
 
 It's recommended to install POV-Ray and LDView for extended features.
 
+The Order of which to install the software
+
+1. POV-Ray
+2. LDraw
+3. LDView
+
 ### MLCAD
 
 **Mike's LEGO Computer Aided Design** (**MLCAD**) is a virtual modeling program designed for use with LEGO parts. Using the LDraw LEGO parts library, it provides the ability to build virtual LEGO models.
