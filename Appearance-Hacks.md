@@ -11,3 +11,4 @@ TODO: This page is a work in progress
 * [Rainmeter on Wikia](http://rainmeter.wikia.com/)
 * [Rainmeter on DeviantArt](http://rainmeter.deviantart.com/) - Official!
 * [Rainmeter Global on DeviantArt](http://rainmeterglobal.deviantart.com/)
+* https://chandruscm.wordpress.com/2014/10/31/how-to-customize-your-windows-like-a-boss-8-8-1/
