@@ -36,3 +36,11 @@ TODO: This section is also under construction, but it does give me and idea for 
 * ~~http://unity3d.com/~~ Nevermind. For $75/month let's not.  So what if everyone uses it.  I'd much rather buy software than rent it.
 * http://www.microsoft.com/en-us/kinectforwindows/
 * http://www.microsoft.com/microsoft-hololens/en-us
+
+## Other websites
+* https://www.humblebundle.com/
+* http://www.gog.com/
+* http://store.steampowered.com/
+* http://skullgirls.com/
+* http://www.doublefine.com/
+* https://mojang.com/
