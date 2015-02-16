@@ -7,7 +7,7 @@ TODO: This page is a work in progress
 * [Rainmeter](http://rainmeter.net/)
 * [Rainmeter on Customize.org](http://customize.org/rainmeter)
 * [Rainmeter on Github](https://github.com/rainmeter)
-* [Rainmeter on Reddit(https://www.reddit.com/r/rainmeter)
+* [Rainmeter on Reddit](https://www.reddit.com/r/rainmeter)
 * [Rainmeter on Wikia](http://rainmeter.wikia.com/)
 * [Rainmeter on DeviantArt](http://rainmeter.deviantart.com/) - Official!
 * [Rainmeter Global on DeviantArt](http://rainmeterglobal.deviantart.com/)
