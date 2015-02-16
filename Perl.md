@@ -27,3 +27,4 @@ TODO: How would In install OpenGL libraries or drivers?
 * [Strawberry Perl on Github](https://github.com/StrawberryPerl)
 * [Padre](http://padre.perlide.org/) - PERL IDE
 * [Padre Installation instructions for Strawberry Perl](http://padre.perlide.org/download/strawberryperl.html) - use verbose options, or the Command Prompt will look like it is doing nothing.
+* [GNU Compiler Collection](https://gcc.gnu.org/) - included with Strawberry Perl!
