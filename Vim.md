@@ -6,7 +6,7 @@ Installing Vim on Windows is a no brainer.  Just download the self-installing ex
 
 ## SPF13-Vim
 
-#TODO: This section is still under construction
+TODO: This section is still under construction
 
 ## See also
 * [Curl](Curl)
