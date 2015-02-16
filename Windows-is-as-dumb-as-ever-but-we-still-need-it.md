@@ -1,5 +1,7 @@
 > Meatwad: "I thought you said TV was bad!" 
+>
 > Frylock: "Oh, I know. But we f***ing need it."
+>
 > --Aqua Teen Hunger Force
 
 If you haven't figured out by now, Windows is a very, how can I say this, "impaired" operating system.  Most of what Windows is for the past 30 years or so has been very mouse dependent.  Everything you do requires a point-and-click. Sure there are keyboard shortcuts, but a lot of people just need that nudge to remember what they are.
