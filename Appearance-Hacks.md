@@ -1,7 +1,12 @@
 TODO: This page is a work in progress
 
+## Tools
+* [Dexpot](http://dexpot.de/) - Virtual desktops. Multiply your desktop area!
+* [Lauchy](http://www.launchy.net/) - Open Source Keystroke Launcher.
+
 ## External Links
 * [Customize.org](http://customize.org/)
+* [WinCustomize](http://www.wincustomize.com/)
 
 ## Rainmeter
 * [Rainmeter](http://rainmeter.net/)
