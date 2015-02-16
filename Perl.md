@@ -1,4 +1,9 @@
-TODO: This page is a work in progress.
+## Strawberry Perl
+Strawberry Perl isn't just a great way to install Perl but also the open source compilers C and C++!  This software is know as the GNU Compiler Collection (GCC).
+
+When Strawberry Perl is installed, it adds to the `%PATH%` variable the path `C:\Strawberry\c\bin`, where `gcc` (the C compiler) and `g++` (the C++ compiler) are installed.
+
+TODO: How would In install OpenGL libraries or drivers?
 
 ## See Also
 
