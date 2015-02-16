@@ -2,6 +2,8 @@
 
 For years, I was one of the foolish Linux users who though that using Cygwin or MSYS would be a good way to get by using Linux tools on Windows.  After all, Linux is a operating system that is build for people who want to make programs, not just buy them, whereas Windows, like MacOS X, exist for people who can afford to pay $200 for a piece of software that is just good enough for the average consumer.
 
+The problem: When you use Cygwin or Msys, you don't actually emulate a Linux environment.  You're better off using [PuTTY](SSH) to connect to your Linux machine, and if I can just figure out how to get a [VNC](VNC) viewer working, using that too. (Though you should really use command line!)
+
 But let's face it.  Even after using Linux for about 11 years now, you'll still need to fall back on to a Windows machine to do stuff.  Yes, I said Windows. Not Mac.  While the Apple guys appeal to their minimalistic appearance and claims that they don't get viruses (which every operating system gets viruses, some just get more than others), you'll still want to do things beyond the garden walls of the Mac Universe.
 
 So why do we use Windows still?  The corporate world still uses it.  Oh sure, you've seen the artsy-fartsy guys with their MacBook Air everywhere.  Me, I'm still at home when Linux is my primary operating system, but at the end of the day you'll still need to use windows.  And windows will still need to use *LINUX APPLICATIONS* using the Free and Open Source Software (FOSS) tools that are online that have a GPL, MIT, BSD, Mozilla, Oracle, Apache, or some other software license that they will need to actually do things.
