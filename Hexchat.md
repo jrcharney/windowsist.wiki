@@ -14,6 +14,24 @@ You'll want to have installed before hand
 
 The only thing you should download from the Hexchat Downloads Page is the Hexchat installer. NOTHING ELSE!  Get everything else from their respective websites.
 
+## Things to do afterwords
+### Change colors
+Don't burn your eyes out.
+```
+		Foreground	Background
+Regular:	#252A2B		#FAFAF8
+Selected:	#D3D7CF		#204A87
+
+Interface Colors
+New data:	#3465A4		Marker line:	#8F3902
+New message:	#CE5C00		Away user:	#888A85
+Highlight:	#4E9A06		Spell checker:	#A40000
+```
+
+I want to change the colors to whatever Vim's colors by default.  (Solarized sucks!)
+
+### Disable color stripping
+On the Colors panel in the Preferences, uncheck all the color stripping boxes.
 ## Questions
 ### Why isn't GCC used instead of Microsoft Visual C++?
 I'm not sure if Strawberry Perl recently started including GCC, but someone filed a bug a ***few years ago*** claiming that Strawberry Perl was compiled with some older Visual C++ program than Python.  Whatever the case, it might be worth looking into forking Hexchat with WeeChat to make something open source and to determine if Visual anything was involved. (Hopefully not.)
