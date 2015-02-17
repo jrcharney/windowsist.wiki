@@ -7,6 +7,13 @@ As tempinting as it is to go to RailsInstaller.org to install Ruby and Rails, yo
 
 TODO: The steps for this process need to be reconsidered as RailsInstaller.org DOES NOT have the latest stable release (2.2.0) of Ruby!
 
+OK, I realize installing Ruby using the RubyInstaller was a bad idea.  Stay tuned, I'll try to do something.
+
+## gem
+__gem__ is the program for ruby that installs `.gem` extensions.  This includes Ruby on Rails, JRuby, and others.
+
+To see what gems you have that are available, run `gem list`.  A list of `LOCAL GEMS` will appear.
+
 ## irb
 
 __irb__ (Interactive Ruby Shell) is the Ruby REPL. Practice your Ruby code here.
