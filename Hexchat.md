@@ -7,7 +7,7 @@ You'll want to have installed before hand
 
 * [Perl](Perl) - Hint: Install Strawberry Perl to also get the GNU C Compiler Collection!
 * [Python](Python) - Both versions 2 and 3
-* Visual C++ 2013 Redistributable - PROTIP: I noticed this installed when I installed ***League of Legends***.  Install some game that uses it.  I hope to fork Hexchat so such terrible things aren't used.
+* [Visual C++ 2013 Redistributable](http://www.visualstudio.com/downloads/download-visual-studio-vs) - PROTIP: I noticed this installed when I installed *League of Legends*.  Install some game that uses it.  I hope to fork Hexchat so such terrible things aren't used.
 * You don't need to install the spell checking dictionaries, you can get them in the installer.
 * You should install everything that comes with it except the **Translations**. Deselect that one.
   * Actually, I take that back.  Also deselect the Perl and Python interfaces.  Get Perl and Python from the sites I mentioned.
