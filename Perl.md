@@ -3,9 +3,9 @@ __Perl__ is a family of high-level, general-purpose, interpreted, dynamic progra
 The Perl languages borrow features from other programming languages including C, shell scripting (sh), AWK, and sed. They provide powerful text processing facilities without the arbitrary data-length limits of many contemporary Unix command line tools, facilitating easy manipulation of text files. Perl 5 gained widespread popularity in the late 1990s as a CGI scripting language, in part due to its unsurpassed regular expression and string parsing abilities.
 
 ## Strawberry Perl
-Strawberry Perl is a distribution of Perl 5 that is completely open source and works with Windows.
+__Strawberry Perl__ is a distribution of Perl 5 that is completely open source and works with Windows.
 
-Strawberry Perl isn't just a great way to install Perl but also the open source compilers C and C++!  This software is know as the GNU Compiler Collection (GCC).
+Strawberry Perl isn't just a great way to install Perl but also the open source compilers C and C++!  This software is know as the __GNU Compiler Collection__ (GCC).
 
 When Strawberry Perl is installed, it adds to the `%PATH%` variable the path `C:\Strawberry\c\bin`, where `gcc` (the C compiler) and `g++` (the C++ compiler) are installed.
 
