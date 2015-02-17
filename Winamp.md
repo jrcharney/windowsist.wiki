@@ -19,7 +19,7 @@ __Winamp__, the music player that really whips the llama's ass!  Some time in 20
 * http://uploadgeneration.info/Winamp/www.winamp.com/skins.html
 * http://winampheritage.com/skins
 * http://www.winampskins.info
-* http:/www.customize.org
+* http://www.customize.org
 
 ### Winamp plugins
 * http://uploadgeneration.info/Winamp/www.winamp.com/plugins/index.html
