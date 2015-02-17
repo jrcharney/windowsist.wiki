@@ -1,0 +1,1 @@
+__MSYS__, more specifically __msysgit__, comes with [Git for Windows](Github).  Go to that page.
