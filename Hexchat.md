@@ -1,8 +1,25 @@
 __Hexchat__ is an [IRC](IRC) client that is a fork of X-chat.  I had initially wanted to use [WeeChat](WeeChat), but considering that I would need to have installed Cygwin and installed a bunch of other stuff,  someone suggested that I use this instead.  I could have also gone with [IRSSI](IRSSI), but like WeeChat, Linux seems to be where it thrives.
 
+Unlike X-chat, it is not Shareware on Windows.
 
-Unline X-chat, it is not Shareware on Windows.
+## Prerequirements
+You'll want to have installed before hand
 
+* [Perl](Perl) - Hint: Install Strawberry Perl to also get the GNU C Compiler Collection!
+* [Python](Python) - Both versions 2 and 3
+* Visual C++ 2013 Redistributable - PROTIP: I noticed this installed when I installed ***League of Legends***.  Install some game that uses it.  I hope to fork Hexchat so such terrible things aren't used.
+* You don't need to install the spell checking dictionaries, you can get them in the installer.
+* You should install everything that comes with it except the **Translations**. Deselect that one.
+  * Actually, I take that back.  Also deselect the Perl and Python interfaces.  Get Perl and Python from the sites I mentioned.
+
+The only thing you should download from the Hexchat Downloads Page is the Hexchat installer. NOTHING ELSE!  Get everything else from their respective websites.
+
+## Questions
+### Why isn't GCC used instead of Microsoft Visual C++?
+I'm not sure if Strawberry Perl recently started including GCC, but someone filed a bug a ***few years ago*** claiming that Strawberry Perl was compiled with some older Visual C++ program than Python.  Whatever the case, it might be worth looking into forking Hexchat with WeeChat to make something open source and to determine if Visual anything was involved. (Hopefully not.)
+
+### Why would you want to use WeeChat if you could?
+Support for plugins. Not just Perl like IRSSI but C, C++, Lua, Python, Ruby, heck even a bash script.
 ## See Also
 * [IRC](IRC)
 * [WeeChat](WeeChat)
@@ -10,3 +27,4 @@ Unline X-chat, it is not Shareware on Windows.
 
 ## External Links
 * https://hexchat.github.io/
+* https://hexchat.github.io/downloads.html
