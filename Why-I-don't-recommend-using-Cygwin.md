@@ -15,3 +15,5 @@ And of course, there is a Windows port for just about every piece of software he
 And what's the point of PowerShell anyway?  It doesn't work like Bash.  It doesn't come with sed, awk, or grep or any of the other Linux commands worth using?  Fortunately, here at the Windowist Wiki, I am to fix that.  At most there will only be two programs you'll use often: `cmd.exe` and `notepad.exe`  (well, maybe `cmd.exe` and [Vim](Vim), but for now those two.)
 
 Outside of that, there are only four things about Windows that are worth the time of any Linux geek: Word, Excel, the Kinect, and the HoloLens that will eventually come out later in 2015.  Everything else is crap, but Windowist will make things less crappy.
+
+On the other hand, [Git](Github) is using MSYS.  But some of the components for its version of MSYS are older than what MSYS has.  Go to that page to figure out how to set it up and to figure out how to get it to use newer software.
