@@ -14,4 +14,5 @@ Hundreds of other idiots have already ruined file-sharings name by ripping off f
 TLDR: Avoid getting caught. Don't resell your dowloads for money.  Leave the thievery to the executives and the lawyers.
 
 ## External Links
+* http://deluge-torrent.org/
 * http://download.deluge-torrent.org/windows/?C=M;O=D
