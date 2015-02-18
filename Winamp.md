@@ -5,6 +5,10 @@ __Winamp__, the music player that really whips the llama's ass!  Some time in 20
 
 ## See Also
 * Last.FM, which kicked the bucket by killing its streaming service in 2013
+* Spotify - Doesn't have all the music Last.FM used to have (yet, I hope), but it's getting there.
+* SoundCloud.com - Not a program, but the website is good for podcasts and new music.
+* Bandcamp - I haven't tried this yet, but I hear that's also popular for independent music.
+* CDBaby.com - Shop for music by new and independent artists
 
 ## External Links
 * http://www.winamp.com/
