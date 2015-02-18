@@ -11,6 +11,7 @@ Consider installing the [FAR Manager](FAR Manager) first. The ConEmu installer w
 6. Don't change the software even if it installs more than you want. Click next.
 7. Click next.
 8. Click Finish.
+9. Open ConEmu, for now accept the current settings.  If anything needs changing, I'll post it later.
 
 ## See Also
 * [Vim](Vim) - Works with ConEmu
