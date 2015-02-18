@@ -4,6 +4,8 @@ Basically, FAR is a lot like the old DOS file manager or the Midnight Commander 
 
 ## See also
 * [7zip](7zip)
+* [ConEmu](ConEmu)
+* [Console2](Console2)
 
 ## External links
 * http://www.farmanager.com/
