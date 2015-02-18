@@ -39,3 +39,4 @@ TODO: That is something we'll need to figure out.
 ## External links
 * https://windows.github.com/
 * https://msysgit.github.io/
+* http://www.mingw.org/wiki/MSYS
