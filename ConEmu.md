@@ -13,6 +13,9 @@ Consider installing the [FAR Manager](FAR Manager) first. The ConEmu installer w
 8. Click Finish.
 9. Open ConEmu, for now accept the current settings.  If anything needs changing, I'll post it later.
 
+## Things to do
+OK, I need to figure out how to integrate many of the shell based programs including [MSYS](Github), [Vim](Vim), [IDLE](Python), [Padre](Perl), and [irb](Ruby).  Those instructions will be written here shortly.
+
 ## See Also
 * [Vim](Vim) - Works with ConEmu
 * [cmd.exe](cmd.exe) - ConEmu should provide a better interface for cmd.exe
