@@ -1,4 +1,4 @@
-__Haxe__ (Pronounced "haze") is an open source toolkit that allows you to easily build cross-platform tools and applications that target many mainstream platforms.
+__Haxe__ (Pronounced "haze") is an open source toolkit that allows you to easily build cross-platform tools and applications that target many mainstream platforms.  Haxe is used for making games.  Of course it does help to know a programming language first.  Why not [Python](Python) or [Ruby](Ruby)?
 
 The Haxe toolkit includes:
 
