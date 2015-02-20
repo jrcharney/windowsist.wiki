@@ -31,7 +31,7 @@ When programming in Haxe, we will want to get these three main parts.
 6. The software should install. Press Finish.
 7. Open `cmd.exe`.  The `%PATH%` should now have the paths `C:\HaxeToolkit\haxe\` and `C:\HaxeToolkit\neko` appended to it.
 8. Download the OpenFL installer by running `haxelib install openfl`
-9. Install OpenFL by running 'haxelib run openfl setup`. This will download `lime`, `hxcpp`, `openfl-samples`, `box2d`, `actuate`, `layout`, and `swf`.  This will take some time.
+9. Install OpenFL by running `haxelib run openfl setup`. This will download `lime`, `hxcpp`, `openfl-samples`, `box2d`, `actuate`, `layout`, and `swf`.  This will take some time.
 10. Verify that OpenFL was installed by running `openfl`.  It will show an ASCII art logo and close.
 11. Download and install HaxeFlixel using `haxelib install flixel`. Downloads HaxelFlixel (`flixel`).  We could have done this and it would have installed lime and openfl.
 
