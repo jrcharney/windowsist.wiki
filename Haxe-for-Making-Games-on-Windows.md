@@ -1,7 +1,26 @@
-Three pieces of software that look good:
-1. __Haxe__
-2. __OpenFl__
-3. __HaxeFlixel
+__Haxe__ (Pronounced "haze") is an open source toolkit that allows you to easily build cross-platform tools and applications that target many mainstream platforms.
+
+The Haxe toolkit includes:
+
+* __The Haxe programming language__, a modern, high-level, strictly-typed programming language
+* __The Haxe cross-compiler__, a state-of-the-art, lightning-speed compiler for many targets
+* __The Haxe standard library__, a complete, cross-platform library of common functionality
+
+Haxe allows you to compile for the following targets:
+
+* [C++](GNU Compiler Collection)
+* C#
+* Flash
+* [Java](Java)
+* JavaScript (via [Node.js](Node))
+* NekoVM (included with Haxe)
+* PHP
+
+## Haxe, OpenFL, and HaxeFlixel
+When programming in Haxe, we will want to get these three main parts.
+1. __Haxe__ - An open source toolkit that allows you to easily build cross-platform tools and applications that target many mainstream platforms.
+2. __OpenFL__ - The "Open Flash Library" for fast 2D development.
+3. __HaxeFlixel__ - A free, cross-platform 2D game engine powered by Haxe and OpenFL.
 
 ## Installation instructions
 1. Go to http://haxe.org/download/file/3.1.3/haxe-3.1.3-win.exe to download the Haxe installer for Windows.
@@ -24,6 +43,7 @@ So while looking for stuff on Github, I ran into a couple of things that look li
 But give HaxeFlixel a chance first.  Especially since it works with so many other languages.
 
 ## External Links
+* http://try.haxe.org/ - Try out Haxe!
 * http://haxe.org/
   * https://github.com/haxefoundation
   * https://github.com/HaxeFoundation/haxe
