@@ -17,6 +17,8 @@ The only winning move is not to play the game.
 ## What about In-App purchases?
 In-App Purchases (IAPs) only make sense if the IAP extends the functionally of the program permenantly.  If it is top buy the full version of the software and you are content with it. 
 
+Remember **[Fremium](https://en.wikipedia.org/wiki/Freemium) Isn't Free** unless you can buy the full version!
+
 ## Trialware
 If you have 30 day trial on the software, You should be able to start using it whenever. Unless it's like Office 365, then you should really start the trial they day of when you pay most of your bills or get paid.
 
