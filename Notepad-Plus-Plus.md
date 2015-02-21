@@ -8,3 +8,4 @@ TODO: I should write a little bit more about this.
 
 ## External Links
 * http://notepad-plus-plus.org/
+* http://sourceforge.net/projects/notepad-plus/ - Get it from here.  Tunisian hackers defaced the N++ website in January 2015 and I think the guy forgot to check to make sure the page went back up.  As for the bellyachers who feel "offended" by N++ 6.7.4, they can eat a big bowl of pig guts.  You want us not to offend you? Go get the guys who make us want to mock you. Until then Je Suis Charlie and DEAL WITH IT! 
