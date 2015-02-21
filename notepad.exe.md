@@ -4,4 +4,5 @@ Still, Notepad is what comes with Windows as their standard text editor.  There 
 
 ## See Also
 * [Vim](Vim)
+* [Notepad++](Notepad Plus Plus)
 * [cmd.exe](cmd.exe)
