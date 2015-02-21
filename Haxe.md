@@ -33,7 +33,7 @@ When programming in Haxe, we will want to get these three main parts.
 8. Download the OpenFL installer by running `haxelib install openfl`
 9. Install OpenFL by running `haxelib run openfl setup`. This will download `lime`, `hxcpp`, `openfl-samples`, `box2d`, `actuate`, `layout`, and `swf`.  This will take some time.
 10. Verify that OpenFL was installed by running `openfl`.  It will show an ASCII art logo and close.
-11. Download and install HaxeFlixel using `haxelib install flixel`. Downloads HaxelFlixel (`flixel`).  We could have done this and it would have installed lime and openfl.
+11. Download and install HaxeFlixel using `haxelib install flixel`. Downloads HaxelFlixel (`flixel`).  We could have done this and it would have installed `lime` and `openfl`.
 12. Follow the steps in [this project](https://github.com/SeiferTim/flixius).  You have already completed Step 1.
 
 ## HaxeFlixel Alternatives?
@@ -63,3 +63,5 @@ But give HaxeFlixel a chance first.  Especially since it works with so many othe
   * https://github.com/HaxeFlixel/
   * https://github.com/HaxeFlixel/flixel
   * http://haxeflixel.com/documentation/getting-started/
+* http://www.flixel.org/
+  * https://github.com/AdamAtomic/flixel/
