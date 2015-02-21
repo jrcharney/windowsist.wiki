@@ -2,10 +2,22 @@ TODO: I should write a little bit more about this.
 
 **Notepad++** is a text editor and source code editor which provides a little more features than [notepad.exe](Notepad.exe) but is not as complex as [Vim](Vim).
 
+## Installation:
+1. [Download the Notepad++ installer](http://download.tuxfamily.org/notepadplus/6.7.4/npp.6.7.4.Installer.exe).
+2. Run the Installer
+3. Say Yes to the User Account Control
+4. Select your language. English is the default. Click OK.
+5. Click Next
+6. Browse though the license and click I Agree.
+7. The program will be installed at `C:\Program Files (x86)\Notepad++` unless you chose elsewhere. Click Next.
+8. You should install everything except what is in Localization (unless you picked something other than English back in step 4 then pick your language) and the "Set default HTML viewer" (that's what your browser is for! So don't click that) then click Next.
+9. Don't check any of the checkbox options.  Unless you are installing Notepad++ on a thumbdrive, then you can click the first box.  The thirdbox could also be checked, if you want a desktop shortcut.  But if you're not installing to a thumbdrive, don't click the first one.  The rest leave unchecked and press Install.
+10. It's up to you if you want to run Notepad++ when the installation is finished. If you don't want to uncheck the checkbox. Press Finish.
+
 ## See Also
 * [Notepad.exe](Notepad.exe)
 * [Vim](Vim)
 
 ## External Links
 * http://notepad-plus-plus.org/
-* http://download.tuxfamily.org/notepadplus/6.7.4/npp.6.7.4.Installer.exe - Get it from here.  Tunisian hackers defaced the N++ website in January 2015 and I think the guy forgot to check to make sure the page went back up.  As for the bellyachers who feel "offended" by N++ 6.7.4, they can eat a big bowl of pig guts.  You want us not to offend you? Go get the guys who make us want to mock you. Until then Je Suis Charlie and DEAL WITH IT! 
+* http://download.tuxfamily.org/notepadplus/6.7.4/npp.6.7.4.Installer.exe - Get it from here.  Tunisian hackers defaced the Notepad++ website in January 2015 and I think the guy forgot to check to make sure the page went back up.  As for the bellyachers who feel "offended" by Notepad++ 6.7.4, they can eat a big bowl of pig guts.  You want us not to offend you? Go get the guys who make us want to mock you. Until then Je Suis Charlie and DEAL WITH IT! 
