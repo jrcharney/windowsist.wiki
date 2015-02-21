@@ -35,6 +35,12 @@ As for the bellyachers who feel "offended" by Notepad++ 6.7.4, they can eat a bi
 
 To you who feel crossed about it:
 
-You want us not to offend you? You want us to stop making fun of you? Go get the guys who make us want to mock you. Stop letting those Village Idiots of yours make their sick videos where they chop people's heads off and set them on fire.
+You want us not to offend you? You want us to stop making fun of you? Don't hack the people who are standing up for their own way of life.  Go get the guys who make us want to mock you.
+
+Don't waste your time hacking people.  Hacking people online, as Candian Comedian Mike Myers said as his Dr. Evil Personal is like "Two bald men fighting over a comb."  It's really stupid.
+
+If you don't want us to make us make you feel bad or commit what you feel is heresy, stop letting those village idiot psychopaths from Islamic State post their sick videos where they chop people's heads off and set them on fire.
+
+It's not Islam. It's mental illness and mass murder.  KNOCK IT OFF!
 
 Until then Je Suis Charlie and DEAL WITH IT!
