@@ -14,3 +14,6 @@ So why gloat about this?  Because sometimes when you bounce between Linux (or Ma
 
 ## See Also
 * [notepad.exe](notepad.exe)
+* [ConEmu](ConEmu)
+* [MSYS](GitHub)
+* [PuTTY](PuTTY)
