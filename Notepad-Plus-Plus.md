@@ -12,7 +12,14 @@ TODO: I should write a little bit more about this.
 7. The program will be installed at `C:\Program Files (x86)\Notepad++` unless you chose elsewhere. Click Next.
 8. You should install everything except what is in Localization (unless you picked something other than English back in step 4 then pick your language) and the "Set default HTML viewer" (that's what your browser is for! So don't click that) then click Next.
 9. Don't check any of the checkbox options.  Unless you are installing Notepad++ on a thumbdrive, then you can click the first box.  The thirdbox could also be checked, if you want a desktop shortcut.  But if you're not installing to a thumbdrive, don't click the first one.  The rest leave unchecked and press Install.
-10. It's up to you if you want to run Notepad++ when the installation is finished. If you don't want to uncheck the checkbox. Press Finish.
+10. Leave the "Run Notepad++" checkbox checked. Press Finish.
+11. The Notepad++ Plugins manager should show up.  Check all the items and click Update Selected.
+12. If you are asked to update the Plugins Manager, click Yes.
+13. When the upgrades are complete, click Yes to restart Notepad++.
+14. If a message about the GPUP.EXE extension shows up, press OK.  It shouldn't show up anymore after that.
+15. If the first tab that opens in the text that was typed by the program, close it.  When asked if you want to save it, click No.
+16. Close Notepad++ to leave the Adminstrator mode.
+17. Open Notepad++.
 
 ## See Also
 * [Notepad.exe](Notepad.exe)
