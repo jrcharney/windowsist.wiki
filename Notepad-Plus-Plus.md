@@ -37,10 +37,14 @@ To you who feel crossed about it:
 
 You want us not to offend you? You want us to stop making fun of you? Don't hack the people who are standing up for their own way of life.  Go get the guys who make us want to mock you.
 
-Don't waste your time hacking people.  Hacking people online, as Candian Comedian Mike Myers said as his Dr. Evil Personal is like "Two bald men fighting over a comb."  It's really stupid.
+Don't waste your time hacking people.  Hacking people online, as Canadian comedian Mike Myers said as his Dr. Evil Persona, is like "Two bald men fighting over a comb."  It's really stupid.
 
 If you don't want us to make us make you feel bad or commit what you feel is heresy, stop letting those village idiot psychopaths from Islamic State post their sick videos where they chop people's heads off and set them on fire.
 
-It's not Islam. It's mental illness and mass murder.  KNOCK IT OFF!
+It's not Islam. It's mental illness and mass murder.  And you're permitting it to happen.
 
 Until then Je Suis Charlie and DEAL WITH IT!
+
+> 3 "Why do you look at the speck of sawdust in your brother’s eye and pay no attention to the plank in your own eye? 4 How can you say to your brother, ‘Let me take the speck out of your eye,’ when all the time there is a plank in your own eye? 5 You hypocrite, first take the plank out of your own eye, and then you will see clearly to remove the speck from your brother’s eye." --Matthew 7:3-5
+
+I'm sure there is something similar in your own Holy Book.
