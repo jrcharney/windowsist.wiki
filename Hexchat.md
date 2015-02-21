@@ -6,7 +6,7 @@ Unlike X-chat, it is not Shareware on Windows.
 You'll want to have installed before hand
 
 * [Perl](Perl) - Install [Strawberry Perl](http://strawberryperl.com/) to also get the GNU C Compiler Collection!
-* [Python](Python) - [Both versions 2 and 3](https://www.python.org/downloads/windows/)
+* [Python](Python) - [Both versions 2 and 3](https://www.python.org/downloads/windows/).  Also, you will need to add Python to your `%PATH%` variable.
 * [Visual C++ 2013 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=40784) - I hope to fork Hexchat so such terrible things aren't used.
 * You don't need to install the spell checking dictionaries, you can get them in the installer.
 * You should install everything that comes with it except the `Translations`. Deselect that one.
