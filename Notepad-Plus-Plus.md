@@ -24,6 +24,7 @@ TODO: I should write a little bit more about this.
 ## See Also
 * [Notepad.exe](Notepad.exe)
 * [Vim](Vim)
+* [ConEmu](ConEmu)
 
 ## External Links
 * http://notepad-plus-plus.org/
