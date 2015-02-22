@@ -1,3 +1,5 @@
+TODO: This front page is bunk.  Click on one of the articles in the sidebar to get started.
+
 Welcome to the **windowsist wiki!**
 
 * [SSH](SSH)
