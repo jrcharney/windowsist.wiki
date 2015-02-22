@@ -1,4 +1,4 @@
-With exception of Microsoft Office, **there is no reason to RENT software**.  Here at the Windowist Wiki, I want to help Windows users use software that is up to date, but doesn't try to extract your money.
+With exception of [Microsoft Office](Microsoft Office Hacks and Help), **there is no reason to RENT software**.  Here at the Windowist Wiki, I want to help Windows users use software that is up to date, but doesn't try to extract your money.
 
 Software is a luxury.  Unless you need it for your work or hobby you like, there should be no reason you be paying software monthly.
 
