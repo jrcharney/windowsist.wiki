@@ -14,8 +14,6 @@ TODO: What the hell am I talking about?! I need to play around with this a littl
 9. Click Yes when the User Account Control prompt shows up.
 10. Click Finish.
 
-Two items should show up in the Start menu
-
 ## npm
 TODO: Figure out how to add the Node part variables so that node and npm can work in cmd.
 
