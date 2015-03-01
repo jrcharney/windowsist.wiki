@@ -1,5 +1,7 @@
 TODO: The needs to be rewritten.  Click on one of the articles in the sidebar to get started.
 
+UPDATE: Anywhere that says "I don't recommend [Cygwin](Cygwin)" should be replaced with "I DO recommend Cygwin".  Namely if you install [Strawberry Perl](Perl), [Ruby](Ruby), and/or [Python](Python) before installing Cygwin, Cygwin will recognize it.  Its a shame it doesn't do that with [Vim](Vim)...yet.
+
 Welcome to the **windowsist wiki!**  Your guide to [Windows](Microsoft Windows) with a more [open source](Free and Open Source Software) perspective.
 
 While this wiki is designed to encourage the use of open source alternatives to expensive and more recently [**rentware**](Buy or Go Open. DON'T RENT software!), it also serves a a guide for installing, using, creating, and better use of any kind of software running on Windows.
