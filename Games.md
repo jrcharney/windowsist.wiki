@@ -28,6 +28,13 @@ Alone a project can take months, even years.  But when working with others, a be
 
 TODO: This section is also under construction, but it does give me and idea for a game.
 
+## See Also
+* [Logitech F710 Wireless Gamepad](Logitech F710 Wireless Gamepad)
+* [Minecraft](Minecraft)
+* [League of Legends](League of Legends)
+* [Steam](Steam)
+* [Haxe](Haxe) - Make your own games!
+
 ## External Links
 * http://globalgamejam.org/
 * http://www.igda.org/
