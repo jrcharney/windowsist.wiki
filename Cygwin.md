@@ -23,12 +23,12 @@ Mice are for cats. Fingers are for keyboards.  Vim is full of command line stuff
 
 Vim can do auto completion, spell checking.  On the other hand, if you have a computer that crashes, Notepad++ is OK, but Vim can be set up to do periodic backups like Notepad++.
 
-## Should I install SPF13?
-ABSOLUTELY NOT! Use Vim plugins as they should be used! Don't let SPF13 F--- up Vim!  Especially with that awful Solarized theme! ([Perfect Dark](https://github.com/vim-scripts/Perfect-Dark) is way cooler!)
+### Should I install SPF13?
+**ABSOLUTELY NOT!** Use Vim plugins as they should be used! Don't let SPF13 F--- up Vim!  Especially with that awful Solarized theme! ([Perfect Dark](https://github.com/vim-scripts/Perfect-Dark) is way cooler!)
 
 There's plenty of good stuff in SPF13, except SPF13 itself.
 
-## Powerline/Airline looks wrong! FIX IT!
+### Powerline/Airline looks wrong! FIX IT!
 No! You fix it! Download the Powerline fonts.  If that doesn't fix it, talk to the Powerline or Airline guys.
 
 ### Why WeeChat?
