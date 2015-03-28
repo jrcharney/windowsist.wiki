@@ -1,18 +1,41 @@
 **Cygwin** is a set of tools for doing Linux stuff on Windows.  It is not a way to get Linux binaries to run on Windows.  If you want a Linux program to run on Windows in Cygwin, you'll need to compile it from source.  Considering not every mirror for Cygwin binaries is up to date, compiling software from source is recommended, but I'll provide a list of stuff you should compile from source in Cygwin and some things you should just download as binaries later in this article.
 
-## What happened to using the Windows version of stuff to work with Cygwin?
+## First some questions to answer
+### What happened to using the Windows version of stuff to work with Cygwin?
 I'll admit, I really _REALLY_ wanted to get [[Strawberry Perl|Perl]], [[Python]], [[Ruby]], and [[Vim]] to work for Cygwin without needing to install it again for Cygwin.  I'm no fan of installing packages from Binaries as the distributors never seem to update their as repositories promptly as they should.  Cygwin still has Perl 5.14.  Perl 5.20 is the latest stable release.
 
-## Why not use a wrapper?
+### Why not use a wrapper?
 Tried that. It didn't work. Especially in a 64-bit machine.  It still stalls doing nothing.
 
-## Why Cygwin instead of MSYS?
+### Why Cygwin instead of MSYS?
 Everything breaks in MSYS.  There's always something that never seems to work right.
 
-## Why Cygwin over a [[Virtual Machine]]?
+### Why Cygwin over a [[Virtual Machine]]?
 A VM is OK. But I'm still new to the concept.  That and at the time of this writing, I don't have any spare storaage devices to actually place with VM stuff. (Blame it on the people in the computing industry who though toxic glues would be lighter than using screws and that 64GB is the most amount of storage anyone will ever need on a quad core computer.  They must have been high on that glue!)
 
 I'll eventually get back into VM and [[Portable Apps]] later.
+
+### I installed the Windows version of GitHub. Should I have done that?
+My opinion: No.  What a pain in the neck that is! It runs MSYS. It doesn't have anything that Cygwin has like Perl, Python, or Vim. The GUI SUCKS! (Really, guys?!) You're better off doing everything in text mode, espeically with all things `git`.
+
+### Why isn't gvim part of the binaries section?
+Mice are for cats. Fingers are for keyboards.  Vim is full of command line stuff you should use, you ought to use, and that you ought to know.  There are some things I want to add to Vim to make Vim so awesome, you'll want to dig up the corpse of Douglas Engelbart, the inventor of the mouse, and punch him in the face for creating such a stupid device!
+
+Vim can do auto completion, spell checking.  On the other hand, if you have a computer that crashes, Notepad++ is OK, but Vim can be set up to do periodic backups like Notepad++.
+
+## Should I install SPF13?
+ABSOLUTELY NOT! Use Vim plugins as they should be used! Don't let SPF13 F--- up Vim!  Especially with that awful Solarized theme! ([Perfect Dark](https://github.com/vim-scripts/Perfect-Dark) is way cooler!)
+
+There's plenty of good stuff in SPF13, except SPF13 itself.
+
+## Powerline/Airline looks wrong! FIX IT!
+No! You fix it! Download the Powerline fonts.  If that doesn't fix it, talk to the Powerline or Airline guys.
+
+### Why WeeChat?
+For a couple of reasons.
+
+1. Hexchat sucks as bad as Xchat.
+2. IRSSI is fine, but WeeChat has more features, and you can program plugins in more than just Perl.
 
 ## Getting Started
 
@@ -149,10 +172,10 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `make` - (Devel) The GNU version of the 'make' utility
 * `man-db` - (Base) Man page viewer
 * `mintty` - (Base, Shells) Terminal emulator with native Windows look and feel
-* `ncurses` - (Utils) Terminal display utilies
+* `ncurses` - (Utils) Terminal display utilities
 * `openssh` - (Net) The OpenSSH server and client programs
 * `openssl` - (Base, Net) Utilities from the general purpose cryptography library with TLS implementation
-* `perl` - (Perl, Interpreters) Perl programming language interpreter (Sorry, 5.14-4.3. Why not 5.20.2? That should work, right?)
+* `perl` - (Perl, Interpreters) Perl programming language interpreter (I know it is 5.14-4.3. Cygwin's git wants it. You can still install Why not 5.20.2 from source without problems.)
 * `perl-Error` - (Perl) Perl distribution Error
 * `perl_autorebase` - (Interpreters) Perl programming language interpreter
 * `perl_base - (Perl) Perl programming language interpreter
@@ -166,17 +189,20 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `sed` - (Base) The GNU sed stream editor
 * `tar` - (Base) A GNU file archiving program
 * `terminfo` - (Base) Terminal capability database
-* `tmux` - (Utils) Terminal multiplexer
+* `tmux` - (Utils) Terminal multiplexer (Technically this is up to date.)
 * `tzcode` - (Base, System) Time Zone Database
 * `util-linux` - (Base) Collection of basic system utilities
-* `vim-minimal` - (Base) Minimal Vi text editor
+* `vim-minimal` - (Base) Minimal Vi text editor (This isn't the Vim editor!)
+* `vim` - (Editors) Vi IMproved - enhanced vi editor (This is! And it should be the latest version of version 7.4.) 
+* `vim-common` - (Editors) Vi IMproved - enhanced vi editor (common runtime) (This should match the version of `vim`)
 * `w32api-headers` - (Devel) MinGW-w64 Windows API headers for Cygwin
 * `w32api-runtime` - (Devel) MinGW-w64 Windows API import libraries for Cygwin
-* `weechat` - (Net) Fast, light and extensible chat client (IRC/XMPP)
+* `weechat` - (Net) Fast, light and extensible chat client (IRC/XMPP) (This is up to date!)
 * `weechat-perl` - (Net) Perl scripting plugin for WeeChat
 * `weechat-python` - (Net) Python scripting plugin for WeeChat
 * `which` - (Base) Prints out full path of executables
 * `windows-default-manifest` - Default Windows application manifest
+* `xxd` - (Editors) Hexdump utility (This should match the version of `vim`)
 * `xz` - (Archive) LZMA de/compressor
 * `zlib0` - (Libs) Gzip de/compression library (runtime)
 
@@ -184,7 +210,7 @@ Remember, GCC should be installed from binary.
 
 One of the things I couldn't believe was not selected by default was the `make` program.  This is important for the next section.
 
-We really have not choice with the vim-miminal package. But you can install vim from source.
+We really have not choice with the vim-minimal package. But you can install vim from source.
 
 ### Install these from Source
 I put all of these files into a directory inside Cygwin system, `~/Software`. So `mkdir Software` if this folder does not exist then `cd Software`.
@@ -195,7 +221,7 @@ There are a few commands I like to use to download and install things:
 * `unzip $package` if a `$package` ends with `.zip`
 * `curl -SL $url_of_package | xv${c}` is a combo of the first two commands.  This type of combo is called a pipe.
 * `curl -SL $url_of_package | unzip` should do the first and third commands together.
-* `./configure && make && make install` - The general sequence for installing software from source in a `$package`'s extracted directory.  This varies now because of new software like CMake and sometimes people not following the rules. On Linux, the `make install` part would be `sudo make install` as it would require adminstrator access to installl the software in the `/usr/local` directory.  Not so with Cygwin.
+* `./configure && make && make install` - The general sequence for installing software from source in a `$package`'s extracted directory.  This varies now because of new software like CMake and sometimes people not following the rules. On Linux, the `make install` part would be `sudo make install` as it would require administrator access to install the software in the `/usr/local` directory.  Not so with Cygwin.
 
 If it does install from source, that's good. Perl should do this.
 
@@ -206,9 +232,9 @@ With all that said, we now know the rules of the game.
 In this section, there is an order on how to do this.  Start from the beginning, then go downward.
 
 #### Perl 5.20
-"Wait I just installed Perl 5.14? Why am I installing Perl 5.20?"  Because the Cygwin guys are daft.  Installing Perl 5.20 shouldn't hurt...at least it shouldn't. (I'll have to see about that.)
+"Wait I just installed Perl 5.14? Why am I installing Perl 5.20?"  Because the Cygwin guys are daft.  Installing Perl 5.20 doesn't hurt. And is certainly recommended.
 
-Since my plan of installing Strawberry Perl didn't work out as well as I had planned, here are the instructions for installing Perl 5.20
+Since my plan of installing Strawberry Perl didn't work out as well as I had planned, here are the instructions for installing Perl 5.20.
 
 ```
 cd ~/Software
@@ -230,8 +256,15 @@ cd pv-1.6.0
 cd ..
 ```
 
+#### Powerline (or Airline)
+TODO: I really want to set this up.
+
+My initial thoughts were to install SPF13 for Vim. But that is reckless.  There are things from SPF13 we should install, like Powerline...or is it Airline.  Whichever works with Vim AND Tmux.
+
 #### Python
 TODO: This item is still being worked on.
+
+You can install Python 2.7.8 with Cygwin, but the latest version of Python 2 is 2.7.9, and the Python guys recommend installing Python 3.4.3 now.
 
 **Python 3.4.3** - As much as the Python guys are trying to drag folks kicking and screaming away from Python 2.7.9, most Linux distros are still stuck in Python 2.  But the better books on Python are written about Python 2.  Why the books for Python 3 aren't written as nice is either bad editing or bad guidance.  Python has some bugs that need to be addressed with Cygwin. Which is probably why it's not higher up on the list.  (It could be.)
 
@@ -244,6 +277,11 @@ make
 # If you ran into this error, `recipe for target 'Modules/signalmodule.o' failed`, you'll need to patch it.
  && `make test && make install`
 ```
+
+#### Ruby
+TODO: This is in the works.
+
+The version of ruby that cygwin has is very old!
 
 ## External Links
 * https://cygwin.com/
