@@ -37,6 +37,28 @@ For a couple of reasons.
 1. Hexchat sucks as bad as Xchat.
 2. IRSSI is fine, but WeeChat has more features, and you can program plugins in more than just Perl.
 
+### Why rxvt-unicode?
+Several reasons.
+
+1. I like it.
+2. Weechat likes it.
+3. Vim looks marvelous with it. (256 color mode!)
+4. Tmux looks marvelous with it. (Same reason.)
+5. Powerline (or Airline) looks marvelous with it. (Unicode character support with the Powerline fonts!)
+6. I hope it looks just as marvelous running inside of ConEmu because mintty which is Cygwin's default terminal emulator looks crappy.
+7. I hope transparency is available. (If not, nothing a little ricing can't fix, which I don't want to do yet because Windows 10 is coming out soon, assuming it isn't already here.)
+
+### Vim isn't acting right! How do I fix it?
+Probably because `~/.vimrc` (or as Windows probably calls it `~/_vimrc`) wasn't created yet.  I have a file you can use to set it up and fix some of the most common problems. I also want to set up the auto complete because Notepad++ has it enabled as well as incremental backups like Notepad++ does. (Heaven forbid Microsoft ever make a version of Windows that does not crash.)
+
+### OK, I've installed Weechat, so how do I connect to IRC?
+I'm working on that too.
+
+### Where do I put my Vim plugins? What about Vim themes? AUGH! I CAN'T DO IT! IT'S TOO MUCH WORK!
+Firstly, in response to that last part, watch this video featuring former tennis champion [Shuzo Matsuoka](https://www.youtube.com/watch?v=KxGRhd_iWuE).
+
+Secondly, This should ve easy as putting it the `~/.vim` directory
+
 ## Getting Started
 
 ### Download the Cygwin Installer
@@ -96,6 +118,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `editrights` - (Base) Alter Windows user rights and privileges from command line.
 * `file` - (Base) A utility for determining file types
 * `findutils` - (Base) Utilities for finding files--find, xargs, locate, updatedb
+* `gamin` - (Libs) File Alteration Monitor system (daemon)
 * `gawk` - (Base, Interpreters) GNU awk, a pattern scanning and preocessing language
 * `gcc-core` - (Devel) GNU Compiler Collection (C, OpenMP)
 * `getent` - (Base) Get entries from Name Service Switch libraries
@@ -103,6 +126,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `git-completion` (Devel) Bash completion for Git version control system
 * `grep` - (Base) Search for regular expression matches in text files
 * `groff` - (Text) GNU roff formatter
+* `gsetting-desktop-schemas` - (GNOME) GNOME desktop GSetting schemas
 * `gzip` - (Base) The GNU copression utility
 * `hostname` - (Base) Show host name, domain name, or network address
 * `info` - (Base) GNU documentation viewer
@@ -123,10 +147,15 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libedit0` - (Libs) The NetBSD Editline library (runtime)
 * `libevent2.0_5` - (Libs) Event notification library
 * `libexpat1` - (Libs) Expat XML parser library (shared library)
+* `libfam0` - (Libs) File Alteration Monitory system (runtime library)
 * `libffi6` - (Libs) Portable foreign function interface library
+* `libfontconfig1` - (Libs) Font configuration library
+* `libfreetype6` - (Libs) FreeType font engine
 * `libgcc1` - (Libs) GCC C runtime library
 * `libgcrypt11` (Libs) GnuPG cryptography library
 * `libgdbm4` - (Libs) GNU dbm implementation
+* `libgdk_pixbuf2.0_0` - (Libs) GNOME image loading library (runtime)
+* `libglib2.0_0` - (Libs) GNOME core C function library (runtime)
 * `libgmp10` - (Libs, Math) Library for arbitrary precision arithmetic (C runtime)
 * `libgnutls28` - (Lib, Net) Library implementing TLS 1.0 and SSL 3.0 protocols (runtime)
 * `libgomp1` - (Libs) GCC OpenMP runtime library
@@ -139,6 +168,9 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libidn11` - (Libs) International Domain Name library (runtime)
 * `libintl8` - (Libs) GNU Internationalization runtime library
 * `libisl10` - (Libs) Integer Set Library (runtime)
+* `libjasper1` - (Graphics, Libs) JPEG-2000 codec library (runtime)
+* `libjbig2` - (Libs) JBIG1 codec
+* `libjpeg8` - (Libs) JPEG library with SIMD acceleration
 * `libk5crypto3` - (Libs) Kerberos reference implementation crypto library
 * `libkrb5_3` - (Libs) Kerberos reference implementation library
 * `libkrb5support0` - (Libs) Kerberos reference implementation support library
@@ -155,6 +187,8 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libp11-kit0` - (Libs) PKCS#11 module library
 * `libpcre1` - (Libs) Perl Compatible Regular Expression UTF-8 runtime
 * `libpipeline1` - (Libs) C library for manipulating pipelines of subprocesses - runtime.
+* `libpng-doc` - (Libs) PNG library
+* `libpng16` - (Libs) PNG library
 * `libquadmath0` - (Libs) GCC Quad-Precision Math runtime library
 * `libreadline7` - (Base, Libs) GNU readline and history libraries (runtime)
 * `libsasl2_3` - (Utils) The Cyrus SASL API implementation (Runtime library and Daemon)
@@ -162,10 +196,20 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libsqlite3_0` - (Database, Libs) An embeddable SQL database engine (library)
 * `libssh2_1` - (Net) SSH2 protocol library
 * `libssp0` - (Libs) GCC Stack-Smashing Protection runtime library
+* `libstartup-notification1_0` - () X11 program startup notification library
 * `libstdc++6` - (Libs) GCC C++ runtime library
 * `libtasn1_6` - (Libs, Net) ASN.1 library (runtime)
+* `libtiff6` - (Libs) TIFF image library
 * `libuuid-devel` - (Libs) Universally Unique ID library (development)
 * `libuuid1` - (Libs) Universally Unique ID library (runtime)
+* `libX11-xcb1` - (Libs) X.Org X11 XCB interface (runtime)
+* `libX11_6` - (Libs) X.Org X11 core library (runtime)
+* `libXau6` - (X11) X.Org Xauthority library
+* `libxcb-util1` - (X11) XCB utility library
+* `libxcb1` - (Libs) X Protocol C-Language Bindings (core runtime)
+* `libXdmcp6` - (Libs) X.Org Display Manager Control Protocol library
+* `libXft2` - (Libs) X.Org X Freetype library
+* `libXrender1` - (X11) X.Org Xrender library
 * `libxml2` - (Libs) GNOME XML library (runtime)
 * `login` - (Base) Sign on to a system
 * `lynx` - (Web) A text-based Web Browser
@@ -186,7 +230,9 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `rebase` - (Base, System, Utils) Utilities for rebasing DLLs to load at alternate addresses
 * `rsync` - (Net) Fast remote transfere program (can use existing data to minimize transfer)
 * `run` - (Base) Launch cmdline programs with hidden console
+* `rxvt-unicode` - (Shells) An improved version of rxvt with Unicode support. (Cygwin has 9.20, but the latest version is 9.21.  Weechat, powerline (or airline) prefer this terminal emulator because of Unicode support.)
 * `sed` - (Base) The GNU sed stream editor
+* `shared-mime-info` - (X11) Shared MIME info database
 * `tar` - (Base) A GNU file archiving program
 * `terminfo` - (Base) Terminal capability database
 * `tmux` - (Utils) Terminal multiplexer (Technically this is up to date.)
@@ -282,6 +328,12 @@ make
 TODO: This is in the works.
 
 The version of ruby that cygwin has is very old!
+
+## Future sections
+* OCAML
+* Haxe, Haxeflixel
+* Haskell
+
 
 ## External Links
 * https://cygwin.com/
