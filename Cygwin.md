@@ -168,57 +168,87 @@ There are a few commands I like to use to download and install things:
 With all that said, we should know the rules of the game.
 
 In this section, there is an order on how to do this.  Start from the beginning, then go downward.
-* **Perl 5.20** - Since my plan of installing Strawberry Perl didn't work out as well as I had planned, here are the instructions for installing Perl 5.20
-  1. `cd ~/Software`
-  2. `curl -SL http://www.cpan.org/src/5.0/perl-5.20.2.tar.gz | tar xvz`
-  3. `cd perl-5.20.1`
-  4. `./Configure -des -Dprefix=/usr/local`
-  5. `make && make test && sudo make install`
-  6. `cd ..`
-* **Pipe Viewer** (`pv`) isn't really mandatory, but is is convenient to have.  `pv` lets you use a progress bar in leu of some other method to view the progress of a task, but it must be piped between two processes.
-  1. `cd ~/Software`
-  2. `curl -SL http://www.ivarch.com/programs/sources/pv-1.6.0.tar.bz2 | tar xvj`
-  3. `cd pv-1.6.0`
-  4. `./configure && make && make install`
-  5. `cd ..`
 
+#### Perl 5.20
+Since my plan of installing Strawberry Perl didn't work out as well as I had planned, here are the instructions for installing Perl 5.20
+
+```
+cd ~/Software
+curl -SL http://www.cpan.org/src/5.0/perl-5.20.2.tar.gz | tar xvz
+cd perl-5.20.1
+./Configure -des -Dprefix=/usr/local
+make && make test && sudo make install
+cd ..
+```
+
+#### Pipe Viewer
+**Pipe Viewer** (`pv`) isn't really mandatory, but is is convenient to have.  `pv` lets you use a progress bar in leu of some other method to view the progress of a task, but it must be piped between two processes.
+
+```
+cd ~/Software
+curl -SL http://www.ivarch.com/programs/sources/pv-1.6.0.tar.bz2 | tar xvj
+cd pv-1.6.0
+./configure && make && make install
+cd ..
+```
+
+#### Tmux
 TODO: Things didn't go so well for this part. Working the bugs out.
 
-* **tmux** is must have!  It is a terminal multiplexer.  You need to download `libevents` and `ncurses` to get it to work. This item is higher up on this list so that while something is installing you can use `tmux` to do something else.
-  1. `cd ~/Software`
-  2. `curl -SL http://downloads.sourceforge.net/project/levent/libevent/libevent-2.0/libevent-2.0.22-stable.tar.gz | tar xzv`
-  3. `curl -SL http://invisible-island.net/datafiles/release/ncurses.tar.gz | tar xzv`
-  4. `curl -SL http://downloads.sourceforge.net/tmux/tmux-1.9a.tar.gz | tar xzv`
-  5. `cd libevent-2.0.22-stable/`
-  6. `./configure && make && sudo make install`
-  7. `cd ../ncurses-5.9/`
-  8. `./configure && make && sudo make install`
-  9. `cd ../tmux-1.9a/`
-  10. `./configure && make && sudo make install`
-  11. `cd ..`
-* **cmake** is another `make` program, only instead of `./configure && make && make install`, `cmake` wants you to do this in a directory called `build` that is, you need to `mkdir build && cd build; ../configure && make && make install` when compiling.  `cmake` requires the `ncurses` library, thus installing `tmux` first would be ideal.  I don't know why it wan't a FORTRAN compiler.  I'd like to forgo that if I can. (Who still uses FORTRAN?!)
-  1. `curl -SL http://www.cmake.org/files/v3.2/cmake-3.2.1.tar.gz | tar xvz`
-  2. `cd cmake-3.2.1`
-  3. `./configure && make && make install
+**tmux** is must have!  It is a terminal multiplexer.  You need to download `libevents` and `ncurses` to get it to work. This item is higher up on this list so that while something is installing you can use `tmux` to do something else.
 
-* **weechat**, IRC client. Basically Tech Support during daylight hours (in America).  Hexchat sucks as bad as Xchat.  Alternatively, you could install IRSSI, but weechat has a few more features.  We will use `weechat-ncurses`, so it probably would be smart to install `tmux` first.  Weechat also needs `cmake`.
-  1. `cd ~/Software`
-  2. `curl -SL https://weechat.org/files/src/weechat-1.1.1.tar.bz2 | tar xvj`
-  3. `cd weechat-1.1.1`
-  4. `./configure && make && make install`
-  5. `cd ..`
+```
+cd ~/Software
+curl -SL http://downloads.sourceforge.net/project/levent/libevent/libevent-2.0/libevent-2.0.22-stable.tar.gz | tar xzv
+curl -SL http://invisible-island.net/datafiles/release/ncurses.tar.gz | tar xzv
+curl -SL http://downloads.sourceforge.net/tmux/tmux-1.9a.tar.gz | tar xzv
+cd libevent-2.0.22-stable/
+./configure && make && sudo make install
+cd ../ncurses-5.9/
+./configure && make && sudo make install
+cd ../tmux-1.9a/
+./configure && make && sudo make install
+cd ..
+```
 
+#### CMake
+TODO: Things didn't go so well for this part. Working the bugs out.
+
+**cmake** is another `make` program, only instead of `./configure && make && make install`, `cmake` wants you to do this in a directory called `build` that is, you need to `mkdir build && cd build; ../configure && make && make install` when compiling.  `cmake` requires the `ncurses` library, thus installing `tmux` first would be ideal.  I don't know why it wan't a FORTRAN compiler.  I'd like to forgo that if I can. (Who still uses FORTRAN?!)
+
+```
+curl -SL http://www.cmake.org/files/v3.2/cmake-3.2.1.tar.gz | tar xvz
+cd cmake-3.2.1
+./configure && make && make install
+cd ..
+```
+
+#### WeeChat
+
+**weechat**, IRC client. Basically Tech Support during daylight hours (in America).  Hexchat sucks as bad as Xchat.  Alternatively, you could install IRSSI, but weechat has a few more features.  We will use `weechat-ncurses`, so it probably would be smart to install `tmux` first.  Weechat also needs `cmake`.
+
+```
+cd ~/Software
+curl -SL https://weechat.org/files/src/weechat-1.1.1.tar.bz2 | tar xvj
+cd weechat-1.1.1
+./configure && make && make install
+cd ..
+```
+
+#### Python
 TODO: This item is still being worked on.
 
-* **Python 3.4.3** - As much as the Python guys are trying to drag folks kicking and screaming away from Python 2.7.9, most Linux distros are still stuck in Python 2.  But the better books on Python are written about Python 2.  Why the books for Python 3 aren't written as nice is either bad editing or bad guidance.  Python has some bugs that need to be addressed with Cygwin. Which is probably why it's not higher up on the list.  (It could be.)
-  1. `cd ~/Software`
-  2. `curl -SL https://www.python.org/ftp/python/3.4.3/Python-3.4.3.tar.xz | tar xvJ`
-  3. `cd Python-3.4.3`
-  4. `./configure`
-  5. `make`
-  6. If you ran into this error, `recipe for target 'Modules/signalmodule.o' failed`, you'll need to patch it.
- && `make test && make install`
+**Python 3.4.3** - As much as the Python guys are trying to drag folks kicking and screaming away from Python 2.7.9, most Linux distros are still stuck in Python 2.  But the better books on Python are written about Python 2.  Why the books for Python 3 aren't written as nice is either bad editing or bad guidance.  Python has some bugs that need to be addressed with Cygwin. Which is probably why it's not higher up on the list.  (It could be.)
 
+```
+cd ~/Software
+curl -SL https://www.python.org/ftp/python/3.4.3/Python-3.4.3.tar.xz | tar xvJ
+cd Python-3.4.3
+./configure
+make
+# If you ran into this error, `recipe for target 'Modules/signalmodule.o' failed`, you'll need to patch it.
+ && `make test && make install`
+```
 
 ## External Links
 * https://cygwin.com/
