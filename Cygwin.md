@@ -196,7 +196,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libsqlite3_0` - (Database, Libs) An embeddable SQL database engine (library)
 * `libssh2_1` - (Net) SSH2 protocol library
 * `libssp0` - (Libs) GCC Stack-Smashing Protection runtime library
-* `libstartup-notification1_0` - () X11 program startup notification library
+* `libstartup-notification1_0` - (X11) X11 program startup notification library
 * `libstdc++6` - (Libs) GCC C++ runtime library
 * `libtasn1_6` - (Libs, Net) ASN.1 library (runtime)
 * `libtiff6` - (Libs) TIFF image library
