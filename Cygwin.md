@@ -53,6 +53,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 
 * `_autorebase` - (Base) Incremental autorebase script
 * `alternatives` - (Base) A tool for managing package conflicts
+* `bash-completion` - (Shells) Bash completion enhancements
 * `base-cygwin` - (Base) Initial base installation helper script
 * `base-files` - (Base) A set of important system configuration and setup files.
 * `bash` - (Base, Shells) The GNU Bourne Again SHell
@@ -61,17 +62,22 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `ca-certificates` - (Net) CA root certificates
 * `cmake` - (Devel) Cross-platform makefile generation system
 * `coreutils` - (Base) GNU core utilies (includes fileutils, sh-utils, and textutils)
+* `csih` - (Utils) Provides support for installing cygwin services
 * `curl` - (Net) Multi-protocol file transfer tool
+* `cygrunsrv` - (Admin) NT/W2K service initiator
 * `cygutils` - (Base) A collection of simple utilies (core collection)
 * `cygwin` - (Base) The UNIX emulation engine
 * `cygwin-devel` - (Devel) Core development files
 * `dash` - (Base, Shells) Dash shell
+* `diffutils` - (Utils) A GNU collection of diff utilities
 * `editrights` - (Base) Alter Windows user rights and privileges from command line.
 * `file` - (Base) A utility for determining file types
 * `findutils` - (Base) Utilities for finding files--find, xargs, locate, updatedb
 * `gawk` - (Base, Interpreters) GNU awk, a pattern scanning and preocessing language
 * `gcc-core` - (Devel) GNU Compiler Collection (C, OpenMP)
 * `getent` - (Base) Get entries from Name Service Switch libraries
+* `git` - (Devel) Distributed version control system
+* `git-completion` (Devel) Bash completion for Git version control system
 * `grep` - (Base) Search for regular expression matches in text files
 * `groff` - (Text) GNU roff formatter
 * `gzip` - (Base) The GNU copression utility
@@ -91,6 +97,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libcrypt0` - (Libs) Encryption/Decription utilty and library
 * `libcurl4` - (Libs) Multi-protocol file transfer library (runtime)
 * `libdb5.3` - (Database) Oracle Berkeley DB
+* `libedit0` - (Libs) The NetBSD Editline library (runtime)
 * `libevent2.0_5` - (Libs) Event notification library
 * `libexpat1` - (Libs) Expat XML parser library (shared library)
 * `libffi6` - (Libs) Portable foreign function interface library
@@ -129,10 +136,12 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libreadline7` - (Base, Libs) GNU readline and history libraries (runtime)
 * `libsasl2_3` - (Utils) The Cyrus SASL API implementation (Runtime library and Daemon)
 * `libsmartcols1` - (Libs) Tabular data formatting library (runtime)
+* `libsqlite3_0` - (Database, Libs) An embeddable SQL database engine (library)
 * `libssh2_1` - (Net) SSH2 protocol library
 * `libssp0` - (Libs) GCC Stack-Smashing Protection runtime library
 * `libstdc++6` - (Libs) GCC C++ runtime library
 * `libtasn1_6` - (Libs, Net) ASN.1 library (runtime)
+* `libuuid-devel` - (Libs) Universally Unique ID library (development)
 * `libuuid1` - (Libs) Universally Unique ID library (runtime)
 * `libxml2` - (Libs) GNOME XML library (runtime)
 * `login` - (Base) Sign on to a system
@@ -141,11 +150,18 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `man-db` - (Base) Man page viewer
 * `mintty` - (Base, Shells) Terminal emulator with native Windows look and feel
 * `ncurses` - (Utils) Terminal display utilies
+* `openssh` - (Net) The OpenSSH server and client programs
 * `openssl` - (Base, Net) Utilities from the general purpose cryptography library with TLS implementation
+* `perl` - (Perl, Interpreters) Perl programming language interpreter (Sorry, 5.14-4.3. Why not 5.20.2? That should work, right?)
+* `perl-Error` - (Perl) Perl distribution Error
+* `perl_autorebase` - (Interpreters) Perl programming language interpreter
+* `perl_base - (Perl) Perl programming language interpreter
 * `pk11-kit` - (Libs) PKS#11 module tool
 * `pk11-kit-trust` - (Libs) PKS#11 module library
 * `popt` - (Libs) Library for parsing cmdline parameters - docs and development
+* `python` - (Python, Interpreters) Python language interpretor (Sorry, 2.7.8-1. I can't get 2.7.9 set up. And I don't know how to patch 3.4.3. yet.)
 * `rebase` - (Base, System, Utils) Utilities for rebasing DLLs to load at alternate addresses
+* `rsync` - (Net) Fast remote transfere program (can use existing data to minimize transfer)
 * `run` - (Base) Launch cmdline programs with hidden console
 * `sed` - (Base) The GNU sed stream editor
 * `tar` - (Base) A GNU file archiving program
@@ -156,6 +172,9 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `vim-minimal` - (Base) Minimal Vi text editor
 * `w32api-headers` - (Devel) MinGW-w64 Windows API headers for Cygwin
 * `w32api-runtime` - (Devel) MinGW-w64 Windows API import libraries for Cygwin
+* `weechat` - (Net) Fast, light and extensible chat client (IRC/XMPP)
+* `weechat-perl` - (Net) Perl scripting plugin for WeeChat
+* `weechat-python` - (Net) Python scripting plugin for WeeChat
 * `which` - (Base) Prints out full path of executables
 * `windows-default-manifest` - Default Windows application manifest
 * `xz` - (Archive) LZMA de/compressor
@@ -187,6 +206,8 @@ With all that said, we now know the rules of the game.
 In this section, there is an order on how to do this.  Start from the beginning, then go downward.
 
 #### Perl 5.20
+"Wait I just installed Perl 5.14? Why am I installing Perl 5.20?"  Because the Cygwin guys are daft.  Installing Perl 5.20 shouldn't hurt...at least it shouldn't. (I'll have to see about that.)
+
 Since my plan of installing Strawberry Perl didn't work out as well as I had planned, here are the instructions for installing Perl 5.20
 
 ```
@@ -207,18 +228,6 @@ curl -SL http://www.ivarch.com/programs/sources/pv-1.6.0.tar.bz2 | tar xvj
 cd pv-1.6.0
 ./configure && make && make install
 cd ..
-```
-
-#### WeeChat
-
-**weechat**, IRC client. Basically Tech Support during daylight hours (in America).  Hexchat sucks as bad as Xchat.  Alternatively, you could install IRSSI, but weechat has a few more features.  We will use `weechat-ncurses`, so it probably would be smart to install `tmux` first.  Weechat also needs `cmake`.
-
-```
-cd ~/Software
-curl -SL https://weechat.org/files/src/weechat-1.1.1.tar.bz2 | tar xvj
-cd weechat-1.1.1
-mkdir build && cd build
-cmake .. && make && make install
 ```
 
 #### Python
