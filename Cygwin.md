@@ -81,6 +81,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `less` - (Text) A file pager program, similar to more(1)
 * `libarchive13` - (Archive) Multiple-format archive and compression library
 * `libargp` - (Devel, Libs) Interface for parsing command line arguments
+* `libaspell15` - (Libs, Text) A spell checker designed to eventually replace Ispell (runtime)
 * `libatomic1` - (Libs) GCC C11/C++11 locked atomics runtime library
 * `libattr1` - (Admin, Libs, System) Shared lib for managing filesystem extended attributes
 * `libblkid1` - (Libs) Block device ID library (runtime)
@@ -94,11 +95,15 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libexpat1` - (Libs) Expat XML parser library (shared library)
 * `libffi6` - (Libs) Portable foreign function interface library
 * `libgcc1` - (Libs) GCC C runtime library
+* `libgcrypt11` (Libs) GnuPG cryptography library
 * `libgdbm4` - (Libs) GNU dbm implementation
 * `libgmp10` - (Libs, Math) Library for arbitrary precision arithmetic (C runtime)
+* `libgnutls28` - (Lib, Net) Library implementing TLS 1.0 and SSL 3.0 protocols (runtime)
 * `libgomp1` - (Libs) GCC OpenMP runtime library
+* `libgpg-error0` - (Libs) GnuPG error code library
 * `libgssapi_krb5_2` - (Libs) Kerberos reference implementation GSS-API library
 * `libguile17` - (Interpreters) GNU Scheme interpreter library
+* `libhogweed2` - (Libs) A cryptographical library that is designed to fit easily into more or less any context (hogweed runtime)
 * `libiconv` - (Libs) Unicode iconv() implementation
 * `libiconv2` - (Libs) Unicode iconv() implementation
 * `libidn11` - (Libs) International Domain Name library (runtime)
@@ -156,7 +161,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `xz` - (Archive) LZMA de/compressor
 * `zlib0` - (Libs) Gzip de/compression library (runtime)
 
-Remeber, GCC should be installed from binary.
+Remember, GCC should be installed from binary.
 
 One of the things I couldn't believe was not selected by default was the `make` program.  This is important for the next section.
 
@@ -212,8 +217,8 @@ cd ..
 cd ~/Software
 curl -SL https://weechat.org/files/src/weechat-1.1.1.tar.bz2 | tar xvj
 cd weechat-1.1.1
-./configure && make && make install
-cd ..
+mkdir build && cd build
+cmake .. && make && make install
 ```
 
 #### Python
