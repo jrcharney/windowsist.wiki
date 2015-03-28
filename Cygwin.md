@@ -59,6 +59,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `binutils` - (Devel) GNU assembler, linker, and similar utilities
 * `bzip2` - (Archive) BZip file de/compressor
 * `ca-certificates` - (Net) CA root certificates
+* `cmake` - (Devel) Cross-platform makefile generation system
 * `coreutils` - (Base) GNU core utilies (includes fileutils, sh-utils, and textutils)
 * `curl` - (Net) Multi-protocol file transfer tool
 * `cygutils` - (Base) A collection of simple utilies (core collection)
@@ -78,6 +79,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `info` - (Base) GNU documentation viewer
 * `ipc-utils` - (Base) XSI IPC maintainance utilities
 * `less` - (Text) A file pager program, similar to more(1)
+* `libarchive13` - (Archive) Multiple-format archive and compression library
 * `libargp` - (Devel, Libs) Interface for parsing command line arguments
 * `libatomic1` - (Libs) GCC C11/C++11 locked atomics runtime library
 * `libattr1` - (Admin, Libs, System) Shared lib for managing filesystem extended attributes
@@ -88,6 +90,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libcrypt0` - (Libs) Encryption/Decription utilty and library
 * `libcurl4` - (Libs) Multi-protocol file transfer library (runtime)
 * `libdb5.3` - (Database) Oracle Berkeley DB
+* `libevent2.0_5` - (Libs) Event notification library
 * `libexpat1` - (Libs) Expat XML parser library (shared library)
 * `libffi6` - (Libs) Portable foreign function interface library
 * `libgcc1` - (Libs) GCC C runtime library
@@ -106,10 +109,12 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libkrb5support0` - (Libs) Kerberos reference implementation support library
 * `libltd7` - (Devel) Libtool dynamic library loader (runtime)
 * `liblzma5` - (Libs) LZMA de/compressor library (runtime)
+* `liblzo2_2` - (Libs) LZO data compression library (runtime)
 * `libmetalink3` - (Libs) Metalink XML parser library
 * `libmpc3` - (Libs, Math) C library for multiple-precision floating-point computations with exact rounding (runtime)
 * `libmpc4` - (Libs, Math) A library for multiple-precision floating-point arithmetic with exact rounding (runtime)
-* `libcursesw10` - (Libs) Terminal display library
+* `libncursesw10` - (Libs) Terminal display library
+* `libnettle4` - (Libs) A cryptographic library that is designed to fit easily in more or less any context (libnettle runtime)
 * `libopenldap2_4_2` - (Libs, Net) Lightweight Directory Access Protocol suite (runtime)
 * `libopenssl100` - (Base, Libs) A general purporse cryptography library with TLS implementation
 * `libp11-kit0` - (Libs) PKCS#11 module library
@@ -124,11 +129,13 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `libstdc++6` - (Libs) GCC C++ runtime library
 * `libtasn1_6` - (Libs, Net) ASN.1 library (runtime)
 * `libuuid1` - (Libs) Universally Unique ID library (runtime)
+* `libxml2` - (Libs) GNOME XML library (runtime)
 * `login` - (Base) Sign on to a system
 * `lynx` - (Web) A text-based Web Browser
 * `make` - (Devel) The GNU version of the 'make' utility
 * `man-db` - (Base) Man page viewer
 * `mintty` - (Base, Shells) Terminal emulator with native Windows look and feel
+* `ncurses` - (Utils) Terminal display utilies
 * `openssl` - (Base, Net) Utilities from the general purpose cryptography library with TLS implementation
 * `pk11-kit` - (Libs) PKS#11 module tool
 * `pk11-kit-trust` - (Libs) PKS#11 module library
@@ -138,6 +145,7 @@ TODO: Figure out the heirarchy of these packages, that is which packages depend 
 * `sed` - (Base) The GNU sed stream editor
 * `tar` - (Base) A GNU file archiving program
 * `terminfo` - (Base) Terminal capability database
+* `tmux` - (Utils) Terminal multiplexer
 * `tzcode` - (Base, System) Time Zone Database
 * `util-linux` - (Base) Collection of basic system utilities
 * `vim-minimal` - (Base) Minimal Vi text editor
@@ -165,7 +173,11 @@ There are a few commands I like to use to download and install things:
 * `curl -SL $url_of_package | unzip` should do the first and third commands together.
 * `./configure && make && make install` - The general sequence for installing software from source in a `$package`'s extracted directory.  This varies now because of new software like CMake and sometimes people not following the rules. On Linux, the `make install` part would be `sudo make install` as it would require adminstrator access to installl the software in the `/usr/local` directory.  Not so with Cygwin.
 
-With all that said, we should know the rules of the game.
+If it does install from source, that's good. Perl should do this.
+
+If it won't install from source, don't try to fight to get the absolute latest version to work. Eat your peas and check `setup-x86_64` for the binary, but keep an eye on the version numbers when you select it. Sometimes a binary will have more than one version available for download. It's up to you which version of that you want to use.
+
+With all that said, we now know the rules of the game.
 
 In this section, there is an order on how to do this.  Start from the beginning, then go downward.
 
@@ -188,37 +200,6 @@ cd ..
 cd ~/Software
 curl -SL http://www.ivarch.com/programs/sources/pv-1.6.0.tar.bz2 | tar xvj
 cd pv-1.6.0
-./configure && make && make install
-cd ..
-```
-
-#### Tmux
-TODO: Things didn't go so well for this part. Working the bugs out.
-
-**tmux** is must have!  It is a terminal multiplexer.  You need to download `libevents` and `ncurses` to get it to work. This item is higher up on this list so that while something is installing you can use `tmux` to do something else.
-
-```
-cd ~/Software
-curl -SL http://downloads.sourceforge.net/project/levent/libevent/libevent-2.0/libevent-2.0.22-stable.tar.gz | tar xzv
-curl -SL http://invisible-island.net/datafiles/release/ncurses.tar.gz | tar xzv
-curl -SL http://downloads.sourceforge.net/tmux/tmux-1.9a.tar.gz | tar xzv
-cd libevent-2.0.22-stable/
-./configure && make && sudo make install
-cd ../ncurses-5.9/
-./configure && make && sudo make install
-cd ../tmux-1.9a/
-./configure && make && sudo make install
-cd ..
-```
-
-#### CMake
-TODO: Things didn't go so well for this part. Working the bugs out.
-
-**cmake** is another `make` program, only instead of `./configure && make && make install`, `cmake` wants you to do this in a directory called `build` that is, you need to `mkdir build && cd build; ../configure && make && make install` when compiling.  `cmake` requires the `ncurses` library, thus installing `tmux` first would be ideal.  I don't know why it wan't a FORTRAN compiler.  I'd like to forgo that if I can. (Who still uses FORTRAN?!)
-
-```
-curl -SL http://www.cmake.org/files/v3.2/cmake-3.2.1.tar.gz | tar xvz
-cd cmake-3.2.1
 ./configure && make && make install
 cd ..
 ```
@@ -255,9 +236,6 @@ make
 * https://gcc.gnu.org/
 * https://www.perl.org/get.html
 * http://perldoc.perl.org/perlcygwin.html
-* http://tmux.sourceforge.net/
-* http://libevent.org/
-
 * http://www.cmake.org/
 * https://weechat.org/download/
 * http://www.ivarch.com/programs/pv.shtml
