@@ -48,8 +48,17 @@ Several reasons.
 6. I hope it looks just as marvelous running inside of ConEmu because mintty which is Cygwin's default terminal emulator looks crappy.
 7. I hope transparency is available. (If not, nothing a little ricing can't fix, which I don't want to do yet because Windows 10 is coming out soon, assuming it isn't already here.)
 
+On the other hand, something about getting the X server set up, I'll have to look into that.
+
 ### Vim isn't acting right! How do I fix it?
 Probably because `~/.vimrc` (or as Windows probably calls it `~/_vimrc`) wasn't created yet.  I have a file you can use to set it up and fix some of the most common problems. I also want to set up the auto complete because Notepad++ has it enabled as well as incremental backups like Notepad++ does. (Heaven forbid Microsoft ever make a version of Windows that does not crash.)
+
+I have a good `.vimrc` file to use for Vim for starting out from my Lunarize project. Download that. (I'll post one in this repo later.)
+
+```
+cd ~
+curl -SL https://raw.githubusercontent.com/jrcharney/lunarize/master/vimrc -o .vimrc
+```
 
 ### OK, I've installed Weechat, so how do I connect to IRC?
 I'm working on that too.
@@ -85,7 +94,7 @@ Let's get some quick steps out of the way:
 7. Chose a download site.  Here you are presented with a list of mirror, websites where the binary and source packages are held.  I would recommend a website that starts with `http:` rather than `ftp:`.  Up until recently, I had used the Georgia Tech server for a mirror, but I recently saw a prompt saying that Cygwin wasn't using that one anymore.  If that happens, use a different mirror.  I'm using `http://mirrors.go-parts.com/`.  You should try to use the same mirror every time.  You learn why quick when your Download directory is full of folders like `http%3a%2f%2fmirrors.go-parts.com%2fcygwin%2f`, which are created whenever you use a new mirror.  But it doesn't hurt to browse around and find the right mirror.  I'll explain after this list is complete.  Select the mirror you want to use and press Next.
 8. First time installers will find several items already selected for them.  In the "Install these from Binary" section, I have the initial list of things you should and should not install.  You can pick other packages if you want. But as a personal preference, I like to install some things from source, especially since most mirrors will not have the most up to date binaries for other things.  Remember, with Cygwin, you can install Linux software FROM SOURCE, but there is an order on how to do this.  I'll explain some of that order in the "Install these from Source" section.  Select the times in the "Install these from Binary", then press Next.
 9. If another prompt shows up telling you should install more packages that the items you've selected rely on, browse through the list.  If any of them are in the "Install these from Source" sections, you have two options, press Back to cancel the operation, or press Next and install slightly older version of the binary.
-10. When the installation is complete
+10. When the installation is complete press finish. Avoid making repeated desktop shortcuts.
 
 
 ### Find a Good Mirror (for real this time)
@@ -263,6 +272,7 @@ I put all of these files into a directory inside Cygwin system, `~/Software`. So
 
 There are a few commands I like to use to download and install things:
 * `curl -SLO $url_of_package` - Download the package
+* `curl -SL $url_of_file -o new_file_name` - Download a file but with a different name.
 * `tar -xv${c}f $package` - where `${c}` is one of three common options based on the file extension that the `$package` uses: `z` for `.tar.gz` or `.tgz`, `j` for `.tar.bz2` or `tbz2`, or `J` for `.tar.xz`.
 * `unzip $package` if a `$package` ends with `.zip`
 * `curl -SL $url_of_package | xv${c}` is a combo of the first two commands.  This type of combo is called a pipe.
