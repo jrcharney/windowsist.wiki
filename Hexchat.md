@@ -2,6 +2,9 @@ __Hexchat__ is an [IRC](IRC) client that is a fork of X-chat.  I had initially w
 
 Unlike X-chat, it is not Shareware on Windows.
 
+## My adivce
+**Install [[Cygwin]]. Then install [[Weechat]].** For some reason, Hexchat wants you to install [[Python]] before you can use Hexchat.  On Linux that would be OK (considering Python is practically standard with GCC and Perl]], but on Windows where you likely have triplicate of everything somewhere, don't.
+
 ## prerequirements
 You'll want to have installed before hand
 
