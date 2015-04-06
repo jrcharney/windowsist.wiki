@@ -1,9 +1,13 @@
 TODO: This page is still a work in progress
 
-__Ruby__
+**Ruby** is a dynamic, reflective, object-oriented, general-purpose programming language. It was designed and developed in the mid-1990s by Yukihiro "Matz" Matsumoto in Japan. According to its authors, Ruby was influenced by Perl, Smalltalk, Eiffel, Ada, and Lisp.
 
 ## Install Ruby
-As tempinting as it is to go to RailsInstaller.org to install Ruby and Rails, your better off just going to [RubyInstaller.org](http://rubyinstaller.org/) and installing rails seperately or not at all.  If you'd like to use Rails, install it using the **gem** program.
+My advice: **Install [[Cygwin]]. Then install Ruby from source using [RVM.io](https://rvm.io/).**  Follow the instructions on the [Rigel Wiki](https://github.com/jrcharney/rigel/wiki/Ruby).
+
+Alternatively, if you prefer Windows command line or the PowerShell, try the instructions below.
+
+As tempting as it is to go to RailsInstaller.org to install Ruby and Rails, your better off just going to [RubyInstaller.org](http://rubyinstaller.org/) and installing rails seperately or not at all.  If you'd like to use Rails, install it using the **gem** program.
 
 TODO: The steps for this process need to be reconsidered as RailsInstaller.org DOES NOT have the latest stable release (2.2.0) of Ruby!
 
