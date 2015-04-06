@@ -4,6 +4,7 @@ TODO: This page is still a work in progress
 
 ## Install Ruby
 My advice: **Install [[Cygwin]]. Then install Ruby from source using [RVM.io](https://rvm.io/).**  Follow the instructions on the [Rigel Wiki](https://github.com/jrcharney/rigel/wiki/Ruby).
+If you do it the Cygwin way, make sure you have `curl` and `gpg` (via the `gnupg` package) binaries installed.
 
 Alternatively, if you prefer Windows command line or the PowerShell, try the instructions below.
 
