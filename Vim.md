@@ -6,7 +6,18 @@ Installing Vim on Windows is a no brainer.  Just download the self-installing ex
 
 ## SPF13-Vim
 
-TODO: This section is still under construction
+Don't.  It seems like a good idea until you realize some of the dumb things that are in it that ruin it.
+
+I'll post a list of plugins and how to use them later.
+
+## .vimrc
+I recommend downloading my Lunarize `.vimrc` file.  If you are installing Vim for [[Cygwin]], you can get it by running this command.
+
+```
+curl -SL https://github.com/jrcharney/lunarize/blob/master/vimrc -o .vimrc
+```
+
+For windows
 
 ## See also
 * [Curl](Curl)
