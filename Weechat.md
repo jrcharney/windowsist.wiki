@@ -93,6 +93,10 @@ Where in IRSSI you had to use the command `/win prev` or `/win next` to move bet
 
 There are more features I will find as I go along but that one seems most important.
 
+## See also
+* [[Hexchat]]
+* [[IRSSI]]
+
 ## External links
 * https://weechat.org/files/doc/devel/weechat_quickstart.en.html
 * https://gist.github.com/1stvamp/2158128 - The Original OSX hack for Weechat SSL
