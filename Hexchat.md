@@ -5,6 +5,8 @@ Unlike X-chat, it is not Shareware on Windows.
 ## My advice
 **Install [[Cygwin]]. Then install [[Weechat]].** For some reason, Hexchat wants you to install [[Python]] before you can use Hexchat.  On Linux that would be OK (considering Python is practically standard with GCC and Perl]], but on Windows where you likely have triplicate of everything somewhere, don't.
 
+Setting up the colors on Hexchat was also terrible, especially since I couldn't find the setting to see what I just typed.
+
 ## prerequirements
 You'll want to have installed before hand
 
