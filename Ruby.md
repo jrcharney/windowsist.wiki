@@ -4,6 +4,13 @@ TODO: This page is still a work in progress...a really hard work in progress. Tc
 
 ## Install Ruby
 My advice: **Install [[Cygwin]]. Then install Ruby from source using [RVM.io](https://rvm.io/).**  Follow the instructions on the [Rigel Wiki](https://github.com/jrcharney/rigel/wiki/Ruby).
+
+```
+curl -L http://get.rvm.io | bash stable
+# there is some other command that goes here to activate rvm for the first time
+rvm install ruby
+```
+
 If you do it the Cygwin way, make sure you have `curl` and `gpg` (via the `gnupg` package) binaries installed.  You will also need to install Tcl/Tk.  You can either do that by installing Tcl/Tk from the [Tcl/Tk website](http://www.tcl.tk/) (which I never tried but would like to read how that turned out) or look up the `tcl-tk` package (which I did).  Tcl/Tk is an important part of the Ruby installation otherwise RVM will not install Ruby.
 
 Alternatively, if you prefer Windows command line or the PowerShell, try the instructions below.
